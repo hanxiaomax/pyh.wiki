@@ -8,6 +8,7 @@ PyH is a very powerful and compact python module that lets you write HTML conten
   * full CSS and Javascript awareness
   * Automatic tag closure
   * Object-oriented coding of HTML
+
 # How to install PyH #
 Download the latest version of pyh from the [Download tab](http://code.google.com/p/pyh/downloads/list) or directly from here [PyH-0.1.tar.gz](http://pyh.googlecode.com/files/PyH-0.1.tar.gz), unpack it in your working directory or in your system's python directory, usually `/usr/lib/pythonX.X/site-packages` or anywhere visible by the environment variable `$PYTHONPATH`:
 ```
