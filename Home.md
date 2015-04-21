@@ -6,6 +6,6 @@
 
 点击右侧**Page**可以查看:
 
-- [模块介绍]()
-- [英文用户手册]()
-- [中文手册]()
+- [模块介绍](https://github.com/hanxiaomax/pyh/wiki/Code-your-webpage-like-a-GUI!)
+- [英文用户手册](https://github.com/hanxiaomax/pyh/wiki/UserManual)
+- [中文手册](https://github.com/hanxiaomax/pyh/wiki/%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
